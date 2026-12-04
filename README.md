@@ -53,9 +53,9 @@ Two C programs: one builds a small inode-based file-system image, the other adds
 ### <img src="assets/icons/brain.svg" width="22" height="22" alt="" />&nbsp; **Facial Emotion Recognizer**
 <sub>DEEP LEARNING &nbsp;·&nbsp; COMPUTER VISION</sub>
 
-ResNet-34 with spatial attention, trained on AffectNet and fine-tuned on FER2013. Per-class evaluation and misclassification plots show where the model gets confused.
+We develop probabilistic AI methods for facial expression recognition that address emotional ambiguity and human disagreement, improving prediction accuracy, reliability, and uncertainty estimation.
 
-<sub>PyTorch · ResNet-34 · Attention &nbsp;·&nbsp; <a href="https://github.com/mebmrauf/Facial-Emotion-Recognizer">View code ↗</a></sub>
+<sub>PyTorch &nbsp;·&nbsp; <a href="https://fer-ambiguity-lab.azrova.workers.dev/">Visit site ↗</a></sub>
 
 <sub>More: <a href="https://github.com/mebmrauf/Mushroom-Class-Detector">Mushroom classification</a> · <a href="https://github.com/mebmrauf/Air-Quality-Predictor">Air-quality classification</a> · <a href="https://www.bmrauf.me/work">All Works ↗</a></sub>
 
