@@ -29,6 +29,13 @@ A marketplace for recyclable waste, with AI-assisted features. Built with team A
 
 <sub>Next.js · TypeScript · Express · PostgreSQL &nbsp;·&nbsp; <a href="https://circuvo-azrova.vercel.app/">Visit site ↗</a></sub>
 
+### <img src="assets/icons/brain.svg" width="22" height="22" alt="" />&nbsp; **Facial Emotion Recognizer**
+<sub>DEEP LEARNING &nbsp;·&nbsp; COMPUTER VISION</sub>
+
+We develop probabilistic AI methods for facial expression recognition that address emotional ambiguity and human disagreement, improving prediction accuracy, reliability, and uncertainty estimation.
+
+<sub>PyTorch &nbsp;·&nbsp; <a href="https://fer-ambiguity-lab.azrova.workers.dev/">Visit site ↗</a></sub>
+
 ### <img src="assets/icons/shopping-basket.svg" width="22" height="22" alt="" />&nbsp; **Khabari**
 <sub>WEB APP &nbsp;·&nbsp; ENGLISH + বাংলা</sub>
 
@@ -49,13 +56,6 @@ A free community where readers in Bangladesh lend, swap and give away physical b
 Two C programs: one builds a small inode-based file-system image, the other adds a file to it. Superblocks, allocation bitmaps, directory entries and checksums, down to the bytes on disk.
 
 <sub>C · File systems · Inodes &nbsp;·&nbsp; <a href="https://github.com/mebmrauf/MiniVSFS">View code ↗</a></sub>
-
-### <img src="assets/icons/brain.svg" width="22" height="22" alt="" />&nbsp; **Facial Emotion Recognizer**
-<sub>DEEP LEARNING &nbsp;·&nbsp; COMPUTER VISION</sub>
-
-We develop probabilistic AI methods for facial expression recognition that address emotional ambiguity and human disagreement, improving prediction accuracy, reliability, and uncertainty estimation.
-
-<sub>PyTorch &nbsp;·&nbsp; <a href="https://fer-ambiguity-lab.azrova.workers.dev/">Visit site ↗</a></sub>
 
 <sub>More: <a href="https://github.com/mebmrauf/Mushroom-Class-Detector">Mushroom classification</a> · <a href="https://github.com/mebmrauf/Air-Quality-Predictor">Air-quality classification</a> · <a href="https://www.bmrauf.me/work">All Works ↗</a></sub>
 
