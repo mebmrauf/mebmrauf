@@ -14,6 +14,12 @@
 
 <p align="center"><i>“Always dreaming of winning.”</i></p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rauf-pixelated-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/rauf-pixelated-light.png" />
+  <img align="right" src="assets/rauf-pixelated-dark.png" width="220" alt="Pixelated portrait of Rauf" />
+</picture>
+
 I'm **Rauf**, a Computer Science and Engineering graduate from **BRAC University**. I often start by solving a problem in my own life. Sometimes that becomes a useful application; sometimes it takes me deeper into **systems** or **machine learning**.
 
 I care about more than whether something works on paper. When I build software, I question the assumptions, look for where things fail, and check whether the solution works for the people using it. In ML experiments, that means looking past accuracy to precision, false positives and performance across different conditions.
