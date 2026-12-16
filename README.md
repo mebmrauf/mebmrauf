@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-    <img src="assets/hero-dark.svg" width="100%" alt="B M Rauf — a working notebook. Software, machine learning, and the experiments in between. Dhaka, Bangladesh." />
+    <img src="assets/hero-dark.svg" width="100%" alt="B M Rauf — a working notebook with a pixelated portrait. Software, machine learning, and the experiments in between. Dhaka, Bangladesh." />
   </picture>
 </a>
 
@@ -13,12 +13,6 @@
 </p>
 
 <p align="center"><i>“Always dreaming of winning.”</i></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/rauf-pixelated-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/rauf-pixelated-light.png" />
-  <img align="right" src="assets/rauf-pixelated-dark.png" width="220" alt="Pixelated portrait of Rauf" />
-</picture>
 
 I'm **Rauf**, a Computer Science and Engineering graduate from **BRAC University**. I often start by solving a problem in my own life. Sometimes that becomes a useful application; sometimes it takes me deeper into **systems** or **machine learning**.
 
